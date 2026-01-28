@@ -1,0 +1,48 @@
+Folder PATH listing for volume OS
+Volume serial number is 0449-D9E8
+C:.
+¦   about.html
+¦   contact.html
+¦   dashboard.html
+¦   index.html
+¦   pay.php
+¦   payment-success.html
+¦   payment.html
+¦   plans.css
+¦   plans.js
+¦   privacy-policy.html
+¦   refund.html
+¦   services.html
+¦   terms.html
+¦   tree.txt
+¦   
++---api
+¦       index.php
+¦       plans.php
+¦       
++---assests
+¦   +---logo
+¦           favicon-16x16.png
+¦           favicon-32x32.png
+¦           favicon.ico
+¦           logoo.png
+¦           
++---css
+¦       style.css
+¦       
++---js
+¦       app.js
+¦       logo.js
+¦       
++---partials
+¦       navbar.html
+¦       
++---paytm
+        callback.php
+        config.php
+        failed.php
+        intiate.php
+        payment.html
+        PaytmChecksum.php
+        success.php
+        
